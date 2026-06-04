@@ -1,0 +1,11 @@
+{
+  "name": "super-admin-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cd frontend && npm install && npm run dev",
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm install && npm run build",
+    "preview": "cd frontend && npm run preview"
+  }
+}

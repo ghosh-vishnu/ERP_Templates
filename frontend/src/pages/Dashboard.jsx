@@ -2,19 +2,8 @@ import { useEffect } from 'react';
 
 const Dashboard = () => {
   useEffect(() => {
-    // Load dashboard scripts after component mounts
-    const script = document.createElement('script');
-    script.src = '/js/dashboard/dashboard-1.js';
-    script.async = true;
-    document.body.appendChild(script);
-
-    return () => {
-      // Cleanup: remove script when component unmounts
-      const existingScript = document.querySelector('script[src="/js/dashboard/dashboard-1.js"]');
-      if (existingScript) {
-        document.body.removeChild(existingScript);
-      }
-    };
+    // Initialize any Bootstrap components if needed
+    console.log('Dashboard loaded');
   }, []);
 
   return (
